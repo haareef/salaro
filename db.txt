@@ -1,0 +1,21 @@
+{
+  "users": [
+    {
+      "name": "deva",
+      "email": "gdeva123@gmail.com",
+      "password": "Qwert@123"
+    },
+    {
+      "name": "haareef",
+      "email": "haareef1234@gmail.com",
+      "password": "Qwert@12345"
+    },
+    {
+      "name": "deva",
+      "email": "deva123@gmail.com",
+      "password": "Qwert@12345"
+    }
+  ],
+  "savedMonths": {},
+  "session": "deva123@gmail.com"
+}
